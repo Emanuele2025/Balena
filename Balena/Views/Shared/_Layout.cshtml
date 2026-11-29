@@ -10,27 +10,75 @@
     <link rel="stylesheet" href="~/Balena.styles.css" asp-append-version="true" />
 </head>
 <body>
-    <header>
-        <nav class="navbar navbar-expand-sm navbar-toggleable-sm navbar-light bg-white border-bottom box-shadow mb-3">
-            <div class="container-fluid">
-                <a class="navbar-brand" asp-area="" asp-controller="Home" asp-action="Index">Balena</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target=".navbar-collapse" aria-controls="navbarSupportedContent"
-                        aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="navbar-collapse collapse d-sm-inline-flex justify-content-between">
-                    <ul class="navbar-nav flex-grow-1">
-                        <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Index">Home</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link text-dark" asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
-    </header>
+    <div class="layout-container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="menu-title">Menu</div>
+
+            <ul class="menu">
+                <li>
+                    <a href="/Home/Index">
+                        <span class="icon">🏠</span>
+                        <span>Principale</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="/Resources/Index">
+                        <span class="icon">📦</span>
+                        <span>Supermercati</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="/Groups/Index">
+                        <span class="icon">📁</span>
+                        <span>Abbigliamento</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="/Apps/Index">
+                        <span class="icon">⚙️</span>
+                        <span>Ferramenta</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="/Functions/Index">
+                        <span class="icon">⚡</span>
+                        <span>Servizi</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="/Sql/Index">
+                        <span class="icon">🗄️</span>
+                        <span>Ristoranti</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="/Cosmos/Index">
+                        <span class="icon">🌌</span>
+                        <span>Libri e giocattoli</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="/Vm/Index">
+                        <span class="icon">💻</span>
+                        <span>Tecnologia</span>
+                    </a>
+                </li>
+            </ul>
+        </aside>
+
+
+
+
+
     <div class="container">
         <main role="main" class="pb-3">
             @RenderBody()
@@ -46,5 +94,6 @@
     <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
     <script src="~/js/site.js" asp-append-version="true"></script>
     @await RenderSectionAsync("Scripts", required: false)
+    </div>
 </body>
 </html>
