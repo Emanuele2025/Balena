@@ -11,6 +11,10 @@ namespace Balena.Controllers
             return View();
         }
 
+
+        //In futuro, nella seconda versione fare anche il giornalino, con le notizie del quartiere
+        //Database SQL Server
+
         public IActionResult Privacy()
         {
             return View();
