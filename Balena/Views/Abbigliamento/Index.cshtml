@@ -1,3 +1,40 @@
 ﻿@{
     ViewData["Title"] = "Abbigliamento - sedi";
 }
+
+<section class="map-page">
+    <h1>Le nostre sedi</h1>
+    <p class="map-intro">Mappa dei due luoghi di riferimento a Roma.</p>
+
+    <div class="locations" aria-label="Indirizzi indicati sulla mappa">
+        <p><strong>Luogo 1:</strong> Via Val di Non 52, Roma</p>
+        <p><strong>Luogo 2:</strong> Via Val di Non 34, Roma</p>
+    </div>
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+
+    <div id="locations-map" class="map-frame" role="application" aria-label="Mappa interattiva con le due sedi"></div>
+
+    <p class="map-attribution">Mappa © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap</a></p>
+</section>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+    const locationsMap = L.map('locations-map');
+
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        maxZoom: 19,
+        attribution: '&copy; OpenStreetMap contributors'
+    }).addTo(locationsMap);
+
+    const locations = [
+        { coordinates: [41.94395851576146, 12.516605537378414], label: 'Via Val di Non 52, Roma' },
+        { coordinates: [41.944221730219084, 12.516909106370305], label: 'Via Val di Non 34, Roma' }
+    ];
+
+    const markers = locations.map(location =>
+        L.marker(location.coordinates).addTo(locationsMap).bindPopup(location.label)
+    );
+
+    locationsMap.fitBounds(L.featureGroup(markers).getBounds(), { padding: [40, 40] });
+</script>
