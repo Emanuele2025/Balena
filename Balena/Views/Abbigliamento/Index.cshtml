@@ -3,12 +3,12 @@
 }
 
 <section class="map-page">
-    <h1>Le nostre sedi</h1>
+    <h1>Abbigliamento </h1>
     <p class="map-intro">Mappa dei due luoghi di riferimento a Roma.</p>
 
     <div class="locations" aria-label="Indirizzi indicati sulla mappa">
-        <p><strong>Luogo 1:</strong> Via Val di Non 52, Roma</p>
-        <p><strong>Luogo 2:</strong> Via Val di Non 34, Roma</p>
+        <p><strong>Emme Moda:</strong> Via Val di Non 52, Roma</p>
+        <p><strong>Io e te:</strong> Via Val di Non 34, Roma</p>
     </div>
 
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
@@ -28,8 +28,8 @@
     }).addTo(locationsMap);
 
     const locations = [
-        { coordinates: [41.94395851576146, 12.516605537378414], label: 'Via Val di Non 52, Roma' },
-        { coordinates: [41.944221730219084, 12.516909106370305], label: 'Via Val di Non 34, Roma' }
+        { coordinates: [41.94395851576146, 12.516605537378414], label: 'EmmeModa - Via Val di Non 52, Roma' },
+        { coordinates: [41.944221730219084, 12.516909106370305], label: 'Io e te - Via Val di Non 34, Roma' }
     ];
 
     const markers = locations.map(location =>
