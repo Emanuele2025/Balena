@@ -9,6 +9,7 @@
     <div class="locations" aria-label="Indirizzi indicati sulla mappa">
         <p><strong>Emme Moda:</strong> Via Val di Non 52, Roma</p>
         <p><strong>Io e te:</strong> Via Val di Non 34, Roma</p>
+        <p><strong>Iphotesi:</strong> Via Conca d'Oro, 316, Roma</p>
     </div>
 
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
@@ -29,7 +30,8 @@
 
     const locations = [
         { coordinates: [41.94395851576146, 12.516605537378414], label: 'EmmeModa - Via Val di Non 52, Roma' },
-        { coordinates: [41.944221730219084, 12.516909106370305], label: 'Io e te - Via Val di Non 34, Roma' }
+        { coordinates: [41.944221730219084, 12.516909106370305], label: 'Io e te - Via Val di Non 34, Roma' },
+        { coordinates: [41.94436172613087, 12.518453584818516], label: 'Iphotesi - Via Conca d\'Oro, 316, Roma' }
     ];
 
     const markers = locations.map(location =>
